@@ -2,5 +2,3 @@ venv/
 venv310/
 __pycache__/
 *.pyc
-config.bat
-node_modules
